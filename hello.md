@@ -1,2 +1,2 @@
 Hello
-[hello](Wiki Home)
+[[gohome|Home]]
