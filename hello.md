@@ -1,2 +1,2 @@
 Hello
-[hello](Wiki hello)
+[hello](Wiki Home)
